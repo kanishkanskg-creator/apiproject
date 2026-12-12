@@ -1,16 +1,14 @@
-
 function Card(props) {
   return (
-    <>
-   <div  style={{border:"solid black 1px",
-    borderRadius:"10px",
-    width:"250px",
-    }} >
-<img   width={240}       src={props.image} alt="" /> 
-   <h2>{props.title}</h2>
-    <p>{props.price}</p>
-   </div>
-    </>
+    <article className="product-card">
+      <div className="product-image">
+        <img src={props.image} alt={props.title} />
+      </div>
+      <div className="product-content">
+        <h2>{props.title}</h2>
+        <p className="product-price">${Number(props.price).toFixed(2)}</p>
+      </div>
+    </article>
   )
 }
 

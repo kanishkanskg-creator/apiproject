@@ -1,8 +1,8 @@
-import React from 'react'
-
 function Footer() {
   return (
-    <div>Footer</div>
+    <footer className="site-footer">
+      SECE Catalog · Express API · MongoDB · JWT authentication
+    </footer>
   )
 }
 
